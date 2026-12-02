@@ -1,71 +1,60 @@
-<img width="1000" height="200" alt="tumblr_owi25v6uAo1r4gsiio1_1280_gif (1000×300)" src="https://github.com/user-attachments/assets/aa1872f1-aeb0-459f-9ff1-3dc94faf676b" />
-
 <div align="center">
 
-# 👋 Hi, I'm **Ojasva Agarwal**
-## 🎓 First-Year B.Tech Student @ [CodingGita](https://codinggita.com)
-*Passionate about Software Development, Problem Solving, and Web Technologies.*
+<img src="./profile/cards/header.svg" width="100%" alt="Ojasva Agarwal — GitHub Profile Header" />
 
----
+<br />
 
-💭 *"Wanderer of skills, master of none, but sometimes greater than who only mastered one."*
+<img src="https://komarev.com/ghpvc/?username=ojasvaagarwal&color=FF8A3D&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 
----
+<br /><br />
 
-<!-- Badges / Social Links -->
-<p align="center">
-  <a href="mailto:ojasva.agarwal.cg@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ojasva.agarwal.cg%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/ojasva-agarwal-635b42427/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/u/ojasvaagarwal/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
-</p>
+<img src="./profile/cards/about.svg" width="100%" alt="About Ojasva Agarwal" />
 
-</div>
+<br /><br />
 
----
+<img src="./profile/cards/tech_stack.svg" width="100%" alt="Tech Stack — 36 Tools on 3D Orbital Rings" />
 
-### 🚀 About Me
+<br /><br />
 
-- 👨‍💻 Currently pursuing **B.Tech** and honing my core computer science fundamentals at **CodingGita**.
-- 💡 Deep diving into Data Structures & Algorithms, Problem-Solving, and Full-Stack Development.
-- 🎯 **Goals:** Build impactful software projects, participate in hackathons, and level up daily on LeetCode.
-- ⚡ **Fun Fact:** Driven by curiosity—always exploring new technologies and frameworks.
+<img src="./profile/cards/stats.svg" width="49%" alt="GitHub Stats" />
+<img src="./profile/cards/languages.svg" width="49%" alt="Most Used Languages" />
 
----
+<br /><br />
 
-### 🛠️ Tech Stack & Skills
+<img src="./profile/cards/streak.svg" width="100%" alt="GitHub Contribution Streaks" />
 
-**Languages**  
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<br /><br />
 
-**Developer Tools**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<img src="./profile/cards/tetris.svg" width="100%" alt="Contribution Tetris" />
 
----
+<br /><br />
 
-### 📊 GitHub stats
+<img src="./profile/cards/activity.svg" width="100%" alt="60-Day Contribution Activity Ribbon" />
 
-<div align="center">
+<br /><br />
 
-<!-- GitHub Stats -->
-[![GitHub Streak](https://streak-stats.demolab.com/?user=ojasvaagarwal)
+<img src="./profile/cards/trophies.svg" width="100%" alt="Trophy Cabinet" />
 
+<br /><br />
 
-</div>
+<img src="./profile/cards/achievements.svg" width="100%" alt="GitHub Achievements" />
 
----
+<br /><br />
 
-<div align="center">
-  <sub>Designed with ❤️ by Ojasva Agarwal</sub>
+<img src="./profile/cards/competitive.svg" width="100%" alt="Competitive Programming" />
+
+<br /><br />
+
+<a href="https://github.com/ojasvaagarwal"><img src="./profile/cards/link_github.svg" width="13.4%" alt="GitHub" /></a>
+<a href="mailto:ojasva.agarwal.cg@gmail.com"><img src="./profile/cards/link_email.svg" width="13.4%" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/ojasva-agarwal-635b42427/"><img src="./profile/cards/link_linkedin.svg" width="13.4%" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/ojasvaagarwal/"><img src="./profile/cards/link_leetcode.svg" width="13.4%" alt="LeetCode" /></a>
+<a href="https://www.codechef.com/users/ojasvaagarwal"><img src="./profile/cards/link_codechef.svg" width="13.4%" alt="CodeChef" /></a>
+<a href="https://www.geeksforgeeks.org/user/ojasvaagarwal/"><img src="./profile/cards/link_gfg.svg" width="13.4%" alt="GeeksforGeeks" /></a>
+<a href="https://www.hackerrank.com/profile/ojasvaagarwal"><img src="./profile/cards/link_hackerrank.svg" width="13.4%" alt="HackerRank" /></a>
+
+<br /><br />
+
+<img src="./profile/cards/footer.svg" width="100%" alt="Thanks for stopping by" />
+
 </div>
